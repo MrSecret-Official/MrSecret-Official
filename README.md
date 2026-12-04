@@ -1,21 +1,4 @@
-import user_description
 
-print("""
-┌────────────────────────────────────────────┐  
-│         +++ *Programming Terminal* +++     │  
-├────────────────────────────────────────────┤  
-│  > Exploring cybersecurity and full-stack  │  
-│  > Learning Python                         │  
-│  > Clean solutions, deep impact             │  
-├────────────────────────────────────────────┤  
-│   [ACCESS GRANTED] - Level: **Root**        │  
-│  Growing with every line of code...         │  
-├────────────────────────────────────────────┤  
-│    [WARN] *Maximum Priority: Val* 💚★       │  
-│    > Discord: @mrsecret_official            │  
-│    > Follow for updates and insights       │  
-└────────────────────────────────────────────┘
-""")
 <!---
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠿⠿⠿⠿⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
 ⣿⣿⣿⣿⣿⣿⣿⣿⠟⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠉⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
